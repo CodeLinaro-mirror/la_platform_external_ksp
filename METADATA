@@ -13,8 +13,9 @@ third_party {
   }
   homepage: "https://kotlinlang.org/docs/ksp-overview.html"
   identifier {
-    type: "Archive"
-    value: "https://github.com/google/ksp/releases/download/2.2.10-2.0.2/artifacts.zip"
-    version: "2.2.10-2.0.2"
+    type: "Git"
+    value: "https://github.com/google/ksp.git"
+    version: "148751d807d31940de78f4c58aa58f7ad50476b2"
+    closest_version: "2.2.10-2.0.2"
   }
 }
