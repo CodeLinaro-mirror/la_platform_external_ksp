@@ -33,6 +33,7 @@ java_import_host {
     visibility: [
         "//external/dagger2",
         "//frameworks/libs/systemui/MutableDagger",
+        "//frameworks/libs/systemui/ondeviceintelligencelib:__subpackages__",
         "//build/soong/cmd/kotlinc_incremental",
     ],
     jars: [
